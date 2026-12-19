@@ -1,4 +1,4 @@
-# Lafiyo — proposed AWS architecture
+# Lafiyo: proposed AWS architecture
 
 Lafiyo is designed on AWS to handle patchy, paper-first data from many clinics, refresh forecasts as reports arrive, and keep publicly funded health data protected.
 
@@ -59,20 +59,20 @@ Drafts plain-language LGA availability summaries for programme managers from app
 
 ## Principles
 
-- **Built for real data** — Missing and late reports widen forecast ranges instead of breaking them.
-- **No patient records** — Forecasts use aggregate consumption, never individual patient data.
-- **Scales to a state** — From one LGA to every primary health centre.
+- **Built for real data**. Missing and late reports widen forecast ranges instead of breaking them.
+- **No patient records**. Forecasts use aggregate consumption, never individual patient data.
+- **Scales to a state**. From one LGA to every primary health centre.
 
 ## Safeguards
 
-- **People approve** — Storekeepers and pharmacists approve every reorder and transfer.
-- **Honest ranges** — Forecasts show their uncertainty, wider where reports are missing.
-- **No clinical advice** — Lafiyo plans supply. It never advises on diagnosis, prescribing or dosing.
-- **Protected programme data** — Aggregate data only, encrypted and access-controlled per state.
+- **People approve**. Storekeepers and pharmacists approve every reorder and transfer.
+- **Honest ranges**. Forecasts show their uncertainty, wider where reports are missing.
+- **No clinical advice**. Lafiyo plans supply. It never advises on diagnosis, prescribing or dosing.
+- **Protected programme data**. Aggregate data only, encrypted and access-controlled per state.
 
 ## MVP scope
 
-We start with the primary health centres in one LGA. Clinics report stock on a phone, Lafiyo forecasts demand and recommends transfers and reorders, and storekeepers approve every movement — so we can compare stock-outs and wastage with the previous year.
+We start with the primary health centres in one LGA. Clinics report stock on a phone, Lafiyo forecasts demand and recommends transfers and reorders, and storekeepers approve every movement, so we can compare stock-outs and wastage with the previous year.
 
 - Mobile and paper stock capture
 - Forecasts for essential medicines and vaccines

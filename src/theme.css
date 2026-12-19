@@ -1,31 +1,34 @@
-/* Generated from src/config/business.ts — edit the theme there. */
+/* Brand tokens for Lafiyo. Clinic green and soft blush: reassuring and caring rather than clinical.
+   Generated from the theme in src/config/business.ts. */
 @theme {
   --font-display: "Lexend", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-sans: "Lexend", ui-sans-serif, system-ui, -apple-system, sans-serif;
-  --font-mono: "Fira Code", ui-monospace, "SF Mono", Menlo, monospace;
+  --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
 
-  --color-canvas: #fbf6f3;
-  --color-surface: #ffffff;
-  --color-raised: #f2e9e4;
-  --color-ink: #24161a;
-  --color-soft: #5e4a4f;
-  --color-faint: #957f84;
-  --color-line: #3a2128;
-  --color-accent: #cf3f5a;
-  --color-accent2: #00798c;
-  --color-accent3: #edae49;
-  --color-on-accent: #fff7f8;
-  --color-good: #2a9466;
-  --color-warn: #d18b12;
-  --color-bad: #c9303a;
+  --color-canvas: #f6f3f0;
+  --color-surface: #fcfaf9;
+  --color-raised: #e5e4e1;
+  --color-ink: #09201d;
+  --color-soft: #4b5b58;
+  --color-faint: #8b9491;
+  --color-line: #09201d;
+  --color-accent: #0f5c4d;
+  --color-accent2: #f6b8a8;
+  --color-accent3: #f6dfd8;
+  --color-mint: #d8dfdb;
+  --color-deep: #0b4237;
+  --color-on-accent: #f6f3f0;
+  --color-good: #2f7d5b;
+  --color-warn: #c98a1e;
+  --color-bad: #c2412d;
 
-  --radius-card: 26px;
-  --radius-ctl: 14px;
+  --radius-card: 22px;
+  --radius-ctl: 12px;
   --radius-btn: 999px;
 }
 
 :root {
   color-scheme: light;
   --display-weight: 600;
-  --display-tracking: -0.045em;
+  --display-tracking: -0.035em;
 }
