@@ -1,23 +1,23 @@
 /* Brand tokens for Lafiyo. Clinic green and soft blush: reassuring and caring rather than clinical.
    Generated from the theme in src/config/business.ts. */
 @theme {
-  --font-display: "Lexend", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Source Serif 4", ui-serif, Georgia, serif;
   --font-sans: "Lexend", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
 
-  --color-canvas: #f6f3f0;
-  --color-surface: #fcfaf9;
-  --color-raised: #e5e4e1;
+  --color-canvas: #f4eee6;
+  --color-surface: #fbf9f6;
+  --color-raised: #e4e0d8;
   --color-ink: #09201d;
-  --color-soft: #4b5b58;
-  --color-faint: #8b9491;
+  --color-soft: #4b5a55;
+  --color-faint: #8a918c;
   --color-line: #09201d;
   --color-accent: #0f5c4d;
   --color-accent2: #f6b8a8;
-  --color-accent3: #f6dfd8;
-  --color-mint: #d8dfdb;
+  --color-accent3: #f5dcd1;
+  --color-mint: #d6dbd2;
   --color-deep: #0b4237;
-  --color-on-accent: #f6f3f0;
+  --color-on-accent: #f4eee6;
   --color-good: #2f7d5b;
   --color-warn: #c98a1e;
   --color-bad: #c2412d;
@@ -30,5 +30,5 @@
 :root {
   color-scheme: light;
   --display-weight: 600;
-  --display-tracking: -0.035em;
+  --display-tracking: -0.02em;
 }

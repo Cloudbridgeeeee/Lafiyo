@@ -4,8 +4,8 @@
   "description": "AI demand forecasting for primary health care that predicts essential drug and vaccine needs per facility from disease patterns, seasonality and past consumption, and recommends reorders and redistribution between clinics.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f6f3f0",
-  "theme_color": "#f6f3f0",
+  "background_color": "#f4eee6",
+  "theme_color": "#f4eee6",
   "icons": [
     {
       "src": "/favicon.svg",
